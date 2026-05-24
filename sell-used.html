@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell Used Car</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">MyCars</div>
+</nav>
+
+<div class="form-container">
+  <h1>Sell Used Car</h1>
+
+  <form id="usedCarForm">
+
+    <input type="text" id="company" placeholder="Company Name" required>
+
+    <input type="text" id="model" placeholder="Model Name" required>
+
+    <input type="number" id="year" placeholder="Manufacture Year" required>
+
+    <input type="number" id="km" placeholder="KM Driven" required>
+
+    <select id="condition">
+      <option>Excellent</option>
+      <option>Good</option>
+      <option>Average</option>
+      <option>Poor</option>
+    </select>
+
+    <input type="number" id="price" placeholder="Car Price" required>
+
+    <select id="bargain">
+      <option>Fixed Price</option>
+      <option>Negotiable</option>
+      <option>Open Bargaining</option>
+    </select>
+
+    <input type="file" multiple>
+
+    <button type="submit">Post Used Car</button>
+
+  </form>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
